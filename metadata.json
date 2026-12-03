@@ -1,0 +1,33 @@
+{
+  "versions": {
+    "python": "3.13.5",
+    "scikit-learn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "joblib": "1.5.3"
+  },
+  "features": [
+    "Cement (kg/m3)",
+    "Blast Furnace Slag (kg/m3)",
+    "Fly Ash (kg/m3)",
+    "Silica Fume (kg/m3)",
+    "Calcined Clay (kg/m3)",
+    "Limestone (kg/m3)",
+    "Water (kg/m3)",
+    "Superplasticizer (kg/m3)",
+    "Coarse Aggregate (kg/m3)",
+    "Fine Aggregate (kg/m3)",
+    "Age (day)",
+    "Curing Temperature (\u00b0C)",
+    "Curing Humidity (%)",
+    "Aspect Ratio",
+    "Specimen Volume (mm3)"
+  ],
+  "target": "Compressive Strength (MPa)",
+  "selected_model": "HistGradientBoosting",
+  "seed": 42,
+  "train_rows": 7063,
+  "cv_components": 204,
+  "test_rows_reserved": 1856
+}

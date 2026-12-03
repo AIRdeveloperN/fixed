@@ -1,0 +1,15 @@
+# Exact versions: scikit-learn, numpy, pandas, scipy and joblib must match models/metadata.json,
+# because the saved .joblib models were written with these versions.
+scikit-learn==1.8.0
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+joblib==1.5.3
+threadpoolctl>=3.2,<4
+matplotlib==3.10.8
+seaborn==0.13.2
+# Web app (version tested with all five pages)
+streamlit==1.68.0
+# Only needed to run the notebook
+notebook
+nbclient
